@@ -7,6 +7,9 @@ def run_main(users, main_user):
 
     # Import
     hundoI = f'input/{main_user}/hundo.txt'
+    hundoMaleI = f'input/{main_user}/hundoMale.txt'
+    hundoFemaleI = f'input/{main_user}/hundoFemale.txt'
+    hundoGenderlessI = f'input/{main_user}/hundoGenderless.txt'
     luckyI = f'input/{main_user}/lucky.txt'
     shinyI = f'input/{main_user}/shiny.txt'
     xxlI = f'input/{main_user}/xxl.txt'
@@ -18,6 +21,9 @@ def run_main(users, main_user):
     deletetradeE = f'output/{main_user}/deletetrade.txt'
     fakehundosE = f'output/{main_user}/fakehundos.txt'
     newhundoE = f'output/{main_user}/newhundo.txt'
+    hundoMaleE = f'output/{main_user}/check/hundoMale.txt'
+    hundoFemaleE = f'output/{main_user}/check/hundoFemale.txt'
+    hundoGenderlessE = f'output/{main_user}/check/hundoGenderless.txt'
     kmE = f'output/{main_user}/trade/km.txt'
     nontagE = f'output/{main_user}/nontag.txt'
     perlinalevel1E = f'output/{main_user}/trade/perlibug_level1.txt'
@@ -39,6 +45,9 @@ def run_main(users, main_user):
     listE = f'output/Klozy/{main_user}/lucky+hundo.txt'
     listhundoE = f'output/Klozy/{main_user}/hundo.txt'
     listluckyE = f'output/Klozy/{main_user}/lucky.txt'
+    listhundoMaleE = f'output/Klozy/{main_user}/hundoMale.txt'
+    listhundoFemaleE = f'output/Klozy/{main_user}/hundoFemale.txt'
+    listhundoGenderlessE = f'output/Klozy/{main_user}/hundoGenderless.txt'
     trade_xlcandyE = f'output/Klozy/{main_user}/#trade_xlcandy.txt'
     trade_xlcandyKmE = f'output/Klozy/{main_user}/#Vietnam_xlcandy.txt'
     trade_hundoKmE = f'output/Klozy/{main_user}/#Vietnam_hundo.txt'
@@ -98,6 +107,9 @@ def run_main(users, main_user):
                 fu.func(hundoI, luckyI, listE.replace('Klozy', i), disableDE, ",&", "&", "", "", "")
                 fu.func(hundoI, "", listhundoE.replace('Klozy', i), disableDE, ",&", "&", "", "", "")
                 fu.func("", luckyI, listluckyE.replace('Klozy', i), disableDE, ",&", "&", "", "", "")
+                fu.func(hundoMaleI, "", listhundoMaleE.replace('Klozy', i), disableDE ,",&", "&", "", "", "")
+                fu.func(hundoFemaleI, "", listhundoFemaleE.replace('Klozy', i), disableDE , ",&", "&", "", "", "")
+                fu.func(hundoGenderlessI, "", listhundoGenderlessE.replace('Klozy', i), disableDE, ",&", "&", "", "", "")
                 
             else:
                 fu.func(hundoI, luckyI, listE.replace('Klozy', i), disableEN, ",&", "&", "", "", "")
@@ -132,6 +144,9 @@ def run_main(users, main_user):
             fu.func(luckyI, "", luckycheckE, luckyCheckEN, "", "", "", "", "")
         
         fu.func(hundoI, "", hundocheckE, "", "", "", "", "", "&4*")
+        fu.func(hundoMaleI, "", hundoMaleE, "", "", "", "", "", "&männlich&4*")
+        fu.func(hundoFemaleI, "", hundoFemaleE, "", "", "", "", "", "&weiblich&4*")
+        fu.func(hundoGenderlessI, "", hundoGenderlessE, "", "", "", "", "", "&geschlechtunbekannt&4*")
         fu.func(xxlI, "", xxlcheckE, "", "", "", "", "", "&xxl")
         fu.func(xxsI, "", xxscheckE, "", "", "", "", "", "&xxs")
         fu.func(shinyI, "", shinycheckE, "", "", "", "", "", "&shiny")
